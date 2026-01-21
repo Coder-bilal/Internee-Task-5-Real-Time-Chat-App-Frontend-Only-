@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChatGenie - AI Companion</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+        <!-- Sidebar (Visual only for desktop) -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fa-solid fa-robot"></i>
+                <span>ChatGenie</span>
+            </div>
+            <div class="chat-list">
+                <div class="chat-item active">
+                    <img src="https://api.dicebear.com/7.x/bottts/svg?seed=Felix" alt="Bot">
+                    <div class="chat-info">
+                        <h4>Assistant</h4>
+                        <p>Online</p>
+                    </div>
+                </div>
+            </div>
+            <button class="clear-btn" onclick="clearChat()">
+                <i class="fa-solid fa-trash"></i> Clear History
+            </button>
+        </aside>
+
+        <!-- Main Chat Area -->
+        <main class="chat-interface">
+            <header class="chat-header">
+                <div class="header-info">
+                    <div class="avatar-container">
+                        <img src="https://api.dicebear.com/7.x/bottts/svg?seed=Felix" alt="Bot">
+                        <span class="status-dot"></span>
+                    </div>
+                    <div>
+                        <h3>AI Assistant</h3>
+                        <p class="status-text">Always active</p>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <button><i class="fa-solid fa-phone"></i></button>
+                    <button><i class="fa-solid fa-video"></i></button>
+                    <button><i class="fa-solid fa-ellipsis-vertical"></i></button>
+                </div>
+            </header>
+
+            <div class="messages-container" id="chatBox">
+                <!-- Messages will be injected here -->
+                <div class="message received base-msg">
+                    <p>Hello! I'm your AI assistant. How can I help you today? 👋</p>
+                    <span class="time">Just now</span>
+                </div>
+            </div>
+
+            <div class="input-area">
+                <button class="attach-btn"><i class="fa-solid fa-paperclip"></i></button>
+                <div class="input-wrapper">
+                    <input type="text" id="userInput" placeholder="Type a message..." autocomplete="off">
+                    <button class="emoji-btn"><i class="fa-regular fa-face-smile"></i></button>
+                </div>
+                <button class="send-btn" id="sendBtn">
+                    <i class="fa-solid fa-paper-plane"></i>
+                </button>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
